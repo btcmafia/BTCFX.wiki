@@ -35,4 +35,4 @@ Staff can view all bookings. Completed bookings need to have invoices sent but w
 
 Currently invoices are sent with our bank details for making payment.
 
-ToDo: Integrate t accept debit card payments. 
+ToDo: Integrate to accept debit card payments. 
