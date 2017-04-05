@@ -21,3 +21,7 @@
 10 = Customer has been asked to review the draft invoice.
 
 11 = Invoice has been sent. Booking is closed to changes.
+
+12 = 
+
+13 = Rejected by contractor.
