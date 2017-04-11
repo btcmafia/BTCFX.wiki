@@ -25,3 +25,5 @@
 12 = 
 
 13 = Rejected by contractor.
+
+14 = Deleted.
