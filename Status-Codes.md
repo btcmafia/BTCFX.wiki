@@ -27,3 +27,5 @@
 13 = Rejected by contractor.
 
 14 = Deleted.
+
+15 = Laidaway
